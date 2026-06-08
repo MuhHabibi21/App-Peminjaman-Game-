@@ -1,0 +1,66 @@
+com.rentopia.app-lifecycle-livedata-core-ktx-2.7.0-0 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\0c842b7d9f560bf8340794f1baee18c7\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.rentopia.app-material-icons-core-release-1 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\0d31d70fa1630e043e3041543792ea79\transformed\material-icons-core-release\res
+com.rentopia.app-datastore-1.0.0-2 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\15440affefb0716154efecbbdb175e2c\transformed\datastore-1.0.0\res
+com.rentopia.app-lifecycle-process-2.7.0-3 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\1a6340627b26c89a4211fd28d9d50318\transformed\lifecycle-process-2.7.0\res
+com.rentopia.app-savedstate-ktx-1.2.1-4 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\20f7190d492885b0e626c647de8517ca\transformed\savedstate-ktx-1.2.1\res
+com.rentopia.app-activity-1.8.2-5 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\2ae6b2d04f922c54b512426ff3ddd5d6\transformed\activity-1.8.2\res
+com.rentopia.app-customview-poolingcontainer-1.0.0-6 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\2c44c989b3968238c8c404e3f03cb066\transformed\customview-poolingcontainer-1.0.0\res
+com.rentopia.app-appcompat-resources-1.6.1-7 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\32e8f65949e69f26068b95e7e475e549\transformed\appcompat-resources-1.6.1\res
+com.rentopia.app-lifecycle-runtime-compose-2.7.0-8 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\3327eaca5793016c2e917842952a3781\transformed\lifecycle-runtime-compose-2.7.0\res
+com.rentopia.app-lifecycle-viewmodel-ktx-2.7.0-9 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\3791feab651e8d2f220bae089470573c\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.rentopia.app-lifecycle-livedata-2.7.0-10 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\3bf8d7fd3c545b0930a7a43b84a68f77\transformed\lifecycle-livedata-2.7.0\res
+com.rentopia.app-foundation-layout-release-11 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\410553b97c46ca7e823ff2f5bd22f404\transformed\foundation-layout-release\res
+com.rentopia.app-room-runtime-2.6.1-12 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\4381770c20f2e9f77124fc6680109c7a\transformed\room-runtime-2.6.1\res
+com.rentopia.app-ui-util-release-13 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\466af793d73608a7a0be39ac9b46f5bf\transformed\ui-util-release\res
+com.rentopia.app-lifecycle-runtime-ktx-2.7.0-14 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\46e34733823585bed672a501cc5b3403\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.rentopia.app-datastore-preferences-1.0.0-15 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\4942e69ccb0009ba1eec7dff5f6e0b82\transformed\datastore-preferences-1.0.0\res
+com.rentopia.app-runtime-saveable-release-16 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\541b7a27c6d83a59486be52744a8ee06\transformed\runtime-saveable-release\res
+com.rentopia.app-profileinstaller-1.3.1-17 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\5432b74a267bfde3fc32dcc15621df7f\transformed\profileinstaller-1.3.1\res
+com.rentopia.app-material-release-18 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\61c3aa0905e449084ca0b5b9f0788311\transformed\material-release\res
+com.rentopia.app-ui-text-release-19 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\6d843a147ed80744d4fcc6c7fc78238b\transformed\ui-text-release\res
+com.rentopia.app-ui-release-20 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\70b43631468b91ecdb719784abc4296a\transformed\ui-release\res
+com.rentopia.app-navigation-runtime-2.7.7-21 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\716675a514336d7e8301f448d4304ca8\transformed\navigation-runtime-2.7.7\res
+com.rentopia.app-sqlite-framework-2.4.0-22 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\726d64ca399f36fefac9f57ebbaa91f1\transformed\sqlite-framework-2.4.0\res
+com.rentopia.app-room-ktx-2.6.1-23 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\78b59dc39dc318dffbb2371488f008bf\transformed\room-ktx-2.6.1\res
+com.rentopia.app-ui-tooling-release-24 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\7a1c1901c5c9f984dddaa499ee9d4288\transformed\ui-tooling-release\res
+com.rentopia.app-navigation-compose-2.7.7-25 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\7d9fc95fc3a7372715d38a0c703448c7\transformed\navigation-compose-2.7.7\res
+com.rentopia.app-lifecycle-runtime-2.7.0-26 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\8102eaf19d397be67a63cfb7fd0b52d9\transformed\lifecycle-runtime-2.7.0\res
+com.rentopia.app-core-ktx-1.12.0-27 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\90032f1ea1d8daf0f0ffa707da550821\transformed\core-ktx-1.12.0\res
+com.rentopia.app-material-icons-extended-release-28 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\91f271bdf7106cdc8b6929cc40679191\transformed\material-icons-extended-release\res
+com.rentopia.app-ui-geometry-release-29 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\928bc91d83d4ef3fb4c1a622fd904996\transformed\ui-geometry-release\res
+com.rentopia.app-activity-ktx-1.8.2-30 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\9c1f864e4c985db6d52a8b32da3a2a3e\transformed\activity-ktx-1.8.2\res
+com.rentopia.app-startup-runtime-1.1.1-31 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\9d0a0d21ab534026f687e6f93d86a0ed\transformed\startup-runtime-1.1.1\res
+com.rentopia.app-material-ripple-release-32 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\9e6a94c08c6c25422fc70cc5240147a9\transformed\material-ripple-release\res
+com.rentopia.app-work-runtime-2.9.0-33 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\a77a2adcad8d1ec5d4f902b37ee29715\transformed\work-runtime-2.9.0\res
+com.rentopia.app-work-runtime-ktx-2.9.0-34 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\a7d1194837832b5edd54ee2cadc48207\transformed\work-runtime-ktx-2.9.0\res
+com.rentopia.app-activity-compose-1.8.2-35 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\acaf5ef8c894ebe4c9f760cef9899c72\transformed\activity-compose-1.8.2\res
+com.rentopia.app-lifecycle-livedata-core-2.7.0-36 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\b27e9e35986650ab54207ec493316fe6\transformed\lifecycle-livedata-core-2.7.0\res
+com.rentopia.app-lifecycle-service-2.7.0-37 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\b3fa65d2b50b9e7d2eeb86c79b3c4eca\transformed\lifecycle-service-2.7.0\res
+com.rentopia.app-lifecycle-viewmodel-savedstate-2.7.0-38 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\b4f05f99469897349cce1a0ca183fe52\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.rentopia.app-foundation-release-39 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\b5272781a74220a25797e439dd22b9bd\transformed\foundation-release\res
+com.rentopia.app-lifecycle-viewmodel-compose-2.7.0-40 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\b54f42070c0276c427b1d0a67996e8f1\transformed\lifecycle-viewmodel-compose-2.7.0\res
+com.rentopia.app-runtime-release-41 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\b6477fb41edc9566c7b1a2b143409c38\transformed\runtime-release\res
+com.rentopia.app-ui-tooling-data-release-42 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\b7f59e799142e1398bb27cd38b3f7086\transformed\ui-tooling-data-release\res
+com.rentopia.app-navigation-runtime-ktx-2.7.7-43 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\bbdcf6dda9694aa0128e4c414664fed8\transformed\navigation-runtime-ktx-2.7.7\res
+com.rentopia.app-animation-core-release-44 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\be9c58877e71e15863f57a2a789ab943\transformed\animation-core-release\res
+com.rentopia.app-lifecycle-viewmodel-2.7.0-45 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\c68ae9f7ecd69ae8ac5532a275fabed1\transformed\lifecycle-viewmodel-2.7.0\res
+com.rentopia.app-navigation-common-2.7.7-46 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\d1986e69bbf3c1998ac69d0d4205e1fd\transformed\navigation-common-2.7.7\res
+com.rentopia.app-annotation-experimental-1.4.0-47 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\d2b858a1b806a3d3ce72d3c377d55b18\transformed\annotation-experimental-1.4.0\res
+com.rentopia.app-ui-unit-release-48 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\d908ae172e5329e3dbc6cd25a7bd8f99\transformed\ui-unit-release\res
+com.rentopia.app-emoji2-1.3.0-49 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\da319439ac5e932c08f7add636b55c8a\transformed\emoji2-1.3.0\res
+com.rentopia.app-coil-base-2.5.0-50 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\dcf13be6005c6aaeb64542e782159dac\transformed\coil-base-2.5.0\res
+com.rentopia.app-navigation-common-ktx-2.7.7-51 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\dfd612afe1644b68690397d54f19cdfc\transformed\navigation-common-ktx-2.7.7\res
+com.rentopia.app-animation-release-52 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\e006cae4f2e5eee739d5e2024ffe6791\transformed\animation-release\res
+com.rentopia.app-ui-graphics-release-53 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\ead8be3dd220b9e9f66b1d431bd67cf1\transformed\ui-graphics-release\res
+com.rentopia.app-savedstate-1.2.1-54 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\eb4c2a276307c85e820ee6ea02a7d532\transformed\savedstate-1.2.1\res
+com.rentopia.app-core-1.12.0-55 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\ef3cc804fe1593149bfc67ced83f1c24\transformed\core-1.12.0\res
+com.rentopia.app-material3-release-56 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\f08ad948a9bb60b03a8cc8eea824690f\transformed\material3-release\res
+com.rentopia.app-ui-tooling-preview-release-57 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\f4a76f483e91b153f0d126822ac65dbe\transformed\ui-tooling-preview-release\res
+com.rentopia.app-core-runtime-2.2.0-58 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\f5c4aae7b3851e9a4b44d7af3328db3b\transformed\core-runtime-2.2.0\res
+com.rentopia.app-sqlite-2.4.0-59 C:\Users\Muhammad Habibi\.gradle\caches\8.10\transforms\f829c1e0f00f9707c864a5af232153d6\transformed\sqlite-2.4.0\res
+com.rentopia.app-resValues-60 D:\Koding\Rentopia\app\build\generated\res\resValues\debug
+com.rentopia.app-packageDebugResources-61 D:\Koding\Rentopia\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.rentopia.app-packageDebugResources-62 D:\Koding\Rentopia\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.rentopia.app-merged_res-63 D:\Koding\Rentopia\app\build\intermediates\merged_res\debug
+com.rentopia.app-debug-64 D:\Koding\Rentopia\app\src\debug\res
+com.rentopia.app-main-65 D:\Koding\Rentopia\app\src\main\res

@@ -1,0 +1,9 @@
+R_DEF: Internal format may change without notice
+local
+color primary
+color secondary
+color slate_800
+color slate_900
+color white
+string app_name
+style Theme.Rentopia
